@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  
+  <title>Frontend Mentor | Contact form</title>
+
+</head>
+<body>
+
+  <main class="main__card">
+    <form action="#" method="post" id="contact-form" novalidate>
+      <h1 class="main__card--title">Contact Us</h1>
+
+      <div class="name-row">
+        <div class="main__card--input-group">
+          <label for="first-name">Name <span class="required">*</span></label>
+          <input type="text" id="first-name" class="main__card--input" name="first-name" placeholder="John" aria-describedby="first-name-error" autocomplete="given-name" required>
+          <span class="error-message" id="first-name-error">This field is required</span>
+        </div>
+        <div class="main__card--input-group">
+          <label for="last-name">Last Name <span class="required">*</span></label>
+          <input type="text" id="last-name" class="main__card--input" name="last-name" placeholder="Doe" aria-describedby="last-name-error" autocomplete="family-name" required>
+          <span class="error-message" id="last-name-error">This field is required</span>
+        </div>
+      </div>
+
+
+      <div class="main__card--input-group">
+        <label for="email">Email Address <span class="required">*</span></label>
+        <input type="email" id="email" class="main__card--input" name="email" placeholder="johndoe@example.com" aria-describedby="email-error" autocomplete="email" required>
+        <span class="error-message" id="email-error">Please enter a valid email address</span>
+      </div>
+
+      <fieldset class="main__card--input-group">
+        <legend class="visually-hidden">Query Type <span class="required">*</span></legend>
+        <label for="query-type">Query Type <span class="required">*</span></label>
+        <div class="query-row">
+        <label class="main__card--radio-label">
+          <input type="radio" name="query-type" value="general" aria-describedby="query-type-error" required>
+          <span class="custom-radio"></span>
+          General Enquiry
+        </label>
+        <label class="main__card--radio-label">
+          <input type="radio" name="query-type" value="support" aria-describedby="query-type-error">
+          <span class="custom-radio"></span>
+          Support Request
+        </label>
+        </div>
+        <span class="error-message" id="query-type-error">Please select a query type</span>
+      </fieldset>
+
+      <div class="main__card--input-group">
+        <label for="message">Message <span class="required">*</span></label>
+        <textarea name="message" id="message" class="main__card--input" placeholder="Your message." aria-describedby="message-error" autocomplete="off" required></textarea>
+        <span class="error-message" id="message-error">This field is required</span>
+      </div>
+
+      <div class="main__card--input-group">
+        <label for="consent" id="consent-label">
+        <input type="checkbox" id="consent" name="consent" aria-labelledby="consent-label" aria-describedby="consent-error" required>
+        <span class="custom-checkbox"></span>
+          I consent to being contacted by the team <span class="required-consent">*</span>
+        </label>
+        <span class="error-message" id="consent-error">To submit this form, please consent to being contacted</span>
+      </div>
+
+      <button type="submit" class="main__card--submit">Submit</button>
+    </form>
+
+    <section class="success__state" aria-live="polite" role="status">
+      <h2 class="success__state--title"><span class="checkbox-image"><img src="./assets/images/icon-success-check.svg" alt=""></span>Message Sent!</h2>
+      <p class="success__state--description">Thanks for completing the form. We'll be in touch soon!</p>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
