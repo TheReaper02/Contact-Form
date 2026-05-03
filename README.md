@@ -1,7 +1,7 @@
 
 # Contact Form Project
 
-![Project Showcase](./design/PO.png)
+![Project Showcase](PO.png)
 
 ## Description
 This project is a responsive and accessible contact form built as part of a Frontend Mentor challenge. The form includes validation for all fields, custom-styled radio buttons and checkboxes, and a success message on submission. The design adapts for both mobile and desktop layouts.
